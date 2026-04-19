@@ -1,0 +1,103 @@
+{
+  "project_name": "OForge",
+  "theme": "Light",
+  "archetype": "Editorial & Academic Developer (Swiss & High-Contrast Hybrid)",
+  "colors": {
+    "background": {
+      "default": "#FFFFFF",
+      "subtle": "#FAFAFA",
+      "muted": "#F4F4F5",
+      "glass": "bg-white/80 backdrop-blur-md"
+    },
+    "text": {
+      "primary": "#18181B",
+      "secondary": "#52525B",
+      "tertiary": "#71717A",
+      "inverse": "#FFFFFF",
+      "emerald": "#047857"
+    },
+    "accent": {
+      "primary": "#059669",
+      "hover": "#047857",
+      "light": "#D1FAE5",
+      "border": "#34D399"
+    },
+    "border": {
+      "default": "#E4E4E7",
+      "focus": "#059669"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Playfair Display, serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "styles": {
+      "h1": "font-serif text-5xl md:text-6xl tracking-tight leading-none text-zinc-900",
+      "h2": "font-serif text-3xl md:text-4xl tracking-tight leading-tight text-zinc-900",
+      "h3": "font-serif text-2xl md:text-3xl tracking-tight text-zinc-900",
+      "h4": "font-sans text-xl font-semibold tracking-tight text-zinc-900",
+      "body": "font-sans text-base leading-relaxed text-zinc-600",
+      "mono_label": "font-mono text-xs uppercase tracking-[0.2em] text-zinc-500",
+      "tech_tag": "font-mono text-xs bg-zinc-50 border border-zinc-200 text-zinc-700 px-2 py-1 rounded"
+    }
+  },
+  "spacing_and_layout": {
+    "padding_scale": "p-4, p-8, p-12, p-16, p-24, p-32",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "card_layout": "border border-zinc-200 bg-white rounded-md p-6 shadow-sm",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-4 gap-6",
+    "surface_strategy": "Flat solid surfaces with crisp 1px borders (#E4E4E7). Avoid heavy drop shadows to maintain the academic, editorial feel. Use subtle rounded corners (rounded-md)."
+  },
+  "ui_elements": {
+    "buttons": {
+      "primary": "bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-4 py-2 rounded-md transition-colors",
+      "secondary": "bg-white border border-zinc-200 text-zinc-900 hover:bg-zinc-50 font-medium px-4 py-2 rounded-md transition-colors",
+      "ghost": "text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 font-medium px-4 py-2 rounded-md transition-colors"
+    },
+    "inputs": "bg-white border border-zinc-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-colors",
+    "badges": {
+      "status_idea": "bg-blue-50 text-blue-700 border border-blue-200",
+      "status_progress": "bg-emerald-50 text-emerald-700 border border-emerald-200",
+      "status_completed": "bg-zinc-100 text-zinc-700 border border-zinc-200"
+    }
+  },
+  "imagery": {
+    "style": "Authentic, diverse, academic, and technical. No generic vectors, no emojis.",
+    "urls": {
+      "hero_background": "https://images.unsplash.com/photo-1713647266218-1a2eb84b6718?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGFyY2hpdGVjdHVyYWwlMjBnZW9tZXRyeXxlbnwwfHx8fDE3NzY1MTUzNzR8MA&ixlib=rb-4.1.0&q=85",
+      "hero_students": "https://images.unsplash.com/photo-1632923945613-5dd59357b785?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwzfHxlbmdpbmVlcmluZyUyMHN0dWRlbnRzJTIwY29sbGFib3JhdGluZyUyMGxhcHRvcHxlbnwwfHx8fDE3NzY1MTUzNzR8MA&ixlib=rb-4.1.0&q=85",
+      "university_b2b": "https://images.unsplash.com/photo-1576495199011-eb94736d05d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwYnVpbGRpbmd8ZW58ZW58MHx8fHwxNzc2NTE1Mzc0fDA&ixlib=rb-4.1.0&q=85",
+      "student_avatar_1": "https://images.unsplash.com/photo-1544717305-2782549b5136?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc2NTE1Mzc0fDA&ixlib=rb-4.1.0&q=85",
+      "student_avatar_2": "https://images.unsplash.com/photo-1529068755536-a5ade0dcb4e8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc2NTE1Mzc0fDA&ixlib=rb-4.1.0&q=85",
+      "blog_thumbnail_1": "https://images.pexels.com/photos/3137072/pexels-photo-3137072.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "components": {
+    "GlobalLayout": "Use a white background. Marketing pages should have generous padding (py-24), Dashboard pages should be denser.",
+    "Navbar": "Sticky top, bg-white/80 backdrop-blur-md, border-b border-zinc-200. Clean typographic logo in Serif. Primary links: Feed, Hub, Pro. Right side: Profile avatar and Notifications.",
+    "HeroSection": "Left-aligned heavy typography (Serif H1), monospace overlines. Right side: Editorial image of students collaborating with subtle grid borders behind it.",
+    "ProjectCard": "Use the 'Grid Borders' or flat card strategy. Title in Serif H3. Skills displayed as mono tags. Include a prominent 'Roles Open' section. Use pure HTML/Tailwind for layout, avoid generic Shadcn Card if it feels too 'SaaS'.",
+    "ProposalsList": "Minimalist table or list view for incoming applications. Show Applicant Name, University, Proposal Snippet, and Accept/Reject buttons.",
+    "Chat&Kanban": "For the Pro demo, use the 'Control Room' dense grid strategy. Tight spacing (gap-4). Monospace timestamps.",
+    "BlogHub": "Bento-grid layout for articles. Mix large featured articles (col-span-8) with smaller ones (col-span-4). Use abstract architectural imagery."
+  },
+  "interactions": {
+    "hover": "Subtle background shifts (bg-zinc-50), text color darkens.",
+    "focus": "Always use focus:outline-none focus:ring-2 focus:ring-emerald-500/20.",
+    "transitions": "Use transition-all duration-200 ease-in-out."
+  },
+  "data_testid_rules": "All interactive elements (buttons, links, form inputs) MUST include data-testid (e.g., data-testid='create-project-btn').",
+  "instructions_to_main_agent": [
+    "Build out the app covering both the Marketing Landing Page AND the authenticated views (Feed, Project Details, Create, Profile, Proposals, Chat, Blog Hub).",
+    "Include the Pro Upgrade Flow and the B2B University Dashboard demo.",
+    "Strictly adhere to the WHITE THEME. Do not add dark mode toggles or dark sections. Maintain an editorial, academic, and developer-focused aesthetic.",
+    "ONLY use Emerald Green (#059669) as the primary accent color. NO PURPLE, NO TEAL, NO NEON.",
+    "Mix Serif fonts for headings (like Playfair Display) with Sans-serif for body and Monospace for tags/details.",
+    "Populate the UI with realistic engineering project data (e.g., 'Go-based Distributed Cache', 'WebRTC Video Syncing', not 'Todo App').",
+    "Do NOT use emojis anywhere in the UI. Rely on lucide-react icons.",
+    "Ensure Shadcn components are customized to match this flat, 1px-border, non-shadowy editorial style."
+  ]
+}
